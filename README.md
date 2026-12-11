@@ -1,7 +1,7 @@
 # FreeMoCap + AprilTag
 
 > [!IMPORTANT]
-> Este é um fork do [FreeMoCap](https://github.com/freemocap/freemocap) adaptado para fazer captura de movimento 3D de **marcadores AprilTag**, usado para gerar *groundtruth* de odometria visual-inercial (VIO). O README original do FreeMoCap está preservado, recolhido, no fim desta página.
+> Este é um fork do [FreeMoCap](https://github.com/freemocap/freemocap) adaptado para fazer captura de movimento 3D de **marcadores AprilTag**, usado para gerar *groundtruth* de odometria visual-inercial (VIO). Modificado entre abril e maio de 2026 (código) e em dezembro de 2026 (documentação). O README original do FreeMoCap está preservado, recolhido, no fim desta página.
 
 ## A adaptação
 
@@ -93,8 +93,7 @@ O tracker AprilTag já vem selecionado na aba de processamento. O passo a passo 
 
 ## Créditos
 
-Adaptação desenvolvida por Gustavo Mota Barros e Lucas Reis ([@LucasReis123](https://github.com/LucasReis123)) no Trabalho de Conclusão de Curso.
-<!-- TODO: título do TCC, curso, instituição, orientador(a) e ano -->
+Adaptação desenvolvida por Gustavo Mota Barros e Lucas Reis das Chagas ([@LucasReis123](https://github.com/LucasReis123)).
 
 O FreeMoCap e o SkellyTracker são da [FreeMoCap Foundation](https://freemocap.org), sob licença AGPLv3, mantida neste fork.
 
