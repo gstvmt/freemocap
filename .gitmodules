@@ -1,0 +1,4 @@
+[submodule "submodules/skellytracker"]
+	path = submodules/skellytracker
+	url = https://github.com/gstvmt/skellytracker.git
+	branch = feature/apriltag-integration
